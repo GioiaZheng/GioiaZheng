@@ -30,14 +30,14 @@ inspectable artifacts.
 
 ---
 
-## Technical Report
+## Publications
 
-**[Fixed Shrinkage for Predictive AI Evaluation with Few Observed Labels](https://openreview.net/forum?id=unVHJGkE8n)**
+**Fixed Shrinkage for Predictive AI Evaluation with Few Observed Labels**
 
-Gioia Zheng. Accepted technical report, Predictive AI Evaluation Competition
-(PAIEC) at NeurIPS 2026 · November 2026. Selected for poster presentation.
+Gioia Zheng. Accepted technical report at the Predictive AI Evaluation Competition
+(PAIEC), NeurIPS 2026; selected for poster presentation.
 
-[NeurIPS record](https://neurips.cc/virtual/2026/loc/sydney/183117) · [OpenReview](https://openreview.net/forum?id=unVHJGkE8n) · [Code and reproduction instructions](https://github.com/GioiaZheng/paiec-2026)
+[NeurIPS record](https://neurips.cc/virtual/2026/loc/sydney/183117) · [Report](https://openreview.net/forum?id=unVHJGkE8n) · [Code](https://github.com/GioiaZheng/paiec-2026)
 
 ---
 
